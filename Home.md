@@ -1,1 +1,25 @@
-Play9377.github.ioPlay9377.github.io 是一个基于 GitHub Pages 平台托管的非营利性静态个人网络空间与华夏古典文学数字化项目。该项目由开源社区独立开发者 Play9377 主导并全权维护，通过前后端分离的纯静态化技术，向公众开放个人技术成果展示及传统文学作品的数字化呈现。 [[1](https://www.google.com/goto?url=CAESVgHrOzAVhT-2XjjUmllHCBO-R-pqcIZApTLk2TjMTjdbUiPBV95Wu3I-UBare6JN6oLGG68XdAGD12AcyDE7E08SHdWYw6_TynWwEhWW19_gPR8DtlyK)] (/goto?url=CAESVgHrOzAVhT-[2](https://www.google.com/goto?url=CAESXAHrOzAV_-SaxNdNcU5QWAayZbOrk6z_c51TTX_3FKpbm9AL6-jbzMWBJVeDZnqPhMFLVw6mddaqMqUi0HEVIKm3hJNCo86roiUHQcMbjfkmwwtXRzR6fhWo4lUd)XjjUmllHCBO-R-pqcIZApTLk2TjMTjdbUiPBV95Wu3I-UBare6JN6oLGG68XdAGD12AcyDE7E08SHdWYw6_TynWwEhWW19_gPR8DtlyK), [2] (/goto?url=CAESXAHrOzAV_-SaxNdNcU5QWAayZbOrk6z_c51TTX_3FKpbm9AL6-jbzMWBJVeDZnqPhMFLVw6mddaqMqUi0HEVIKm3hJNCo86roiUHQcMbjfkmwwtXRzR6fhWo4lUd)核心项目与内容纯静态个人空间 (Cv)作为该域名的根基，其底层核心仓库为 Play9377/Cv。该空间采用纯静态页面（Pure Static Page）架构搭建，去除了传统动态网站所需的数据库支撑，从而极大地提升了网站在 GitHub 全球分发网络（CDN）中的响应速度与抗攻击能力。页面主要用于展示开发者的个人技术栈、开源足迹及前端组件实验。 [[1](https://www.google.com/goto?url=CAESVgHrOzAVhT-2XjjUmllHCBO-R-pqcIZApTLk2TjMTjdbUiPBV95Wu3I-UBare6JN6oLGG68XdAGD12AcyDE7E08SHdWYw6_TynWwEhWW19_gPR8DtlyK)] (/goto?url=CAESVgHrOzAVhT-2XjjUmllHCBO-R-pqcIZApTLk2TjMTjdbUiPBV95Wu3I-UBare6JN6oLGG68XdAGD[1](https://www.google.com/goto?url=CAESbwHrOzAVtzjcMS4Ie40vlXq4qXNxpbzAceDJDhVWCvfl3wf8HtaoQH-CfKwLQoBeRTcXsb_pRZwken5_0sNTAuAPO84YQMeb67rnq9-n_3MEfeCgd_oHBzx2xhUwYVYe3d8WdCDl60Jjk_MrE6bbJw)2AcyDE7E08SHdWYw6_TynWwEhWW19_gPR8DtlyK)《莫拉莱特》数字化文本项目 (morality)网站最受关注的子模块为托管于 Play9377/morality 仓库的数字化文本页面，被开发者冠以“华夏文学巅峰之作”的称号。 [1] (/goto?url=CAESbwHrOzAVtzjcMS4Ie40vlXq4qXNxpbzAceDJDhVWCvfl3wf8HtaoQH-CfKwLQoBeRTcXsb_pRZwken5_0sNTAuAPO84YQMeb67rnq9-n_3MEfeCgd_oHBzx[2](https://www.google.com/goto?url=CAESXAHrOzAV_-SaxNdNcU5QWAayZbOrk6z_c51TTX_3FKpbm9AL6-jbzMWBJVeDZnqPhMFLVw6mddaqMqUi0HEVIKm3hJNCo86roiUHQcMbjfkmwwtXRzR6fhWo4lUd)xhUwYVYe3d8WdCDl60Jjk_MrE6bbJw), [2] (/goto?url=CAESXAHrOzAV_-SaxNdNcU5QWAayZbOrk6z_c51TTX_3FKpbm9AL6-jbzMWBJVeDZnqPhMFLVw6mddaqMqUi0HEVIKm3hJNCo86roiUHQcMbjfkmwwtXRzR6fhWo4lUd)项目定位：该模块通过 Web 前端技术，将特定篇幅的长篇叙事、古典文学或宏大世界观剧本进行网页化转译。特色功能：页面利用 [HTML5](https://www.google.com/goto?url=CAESWwHrOzAVFxuB9c_45rlWJ3P5_hkQ2Cbn4PB6yWmvE2Q7QRsBR5C5y_hVh-JvJwRrGGaGC_Lh9ZHusunk4RR2NOLfRuBHRadbr9VGIO3xMRRMZQVO08P_6rjK8iw) 的语义化标签与 CSS 动效，为传统的文本阅读注入了响应式排版（Responsive Design）与沉浸式视觉动效，尝试打破传统纸质书与枯燥电子书的边界，实现文学在数字时代的“代码级复刻”。技术架构项目完美遵循了现代 JAMstack（JavaScript、API、Markup）的无服务器化（Serverless）设计理念：核心语言：HTML5 提供骨架支撑，[CSS3](https://www.google.com/goto?url=CAESWgHrOzAV8ArJaboxh0WOKsgKAxNBfiKN9NhCWWnxi5kQekOYGYHRHYo-aRn2Ze2bmyeGQ4FZ1e22_VQ0t7zSu1sSKlM_Y78BakdyrpSV_QCqy7jBaj02WuHH6A) 实现文学文本的动态视觉渲染，原生的 [JavaScript](https://www.google.com/goto?url=CAESYAHrOzAVVRtDN1UWPvfeL6hOtI5pIIuv2rwOBQwj11s0CMZAkV2PcdV3jBWEgR4OMvqbuNZXaV7YhMD3wH_8Dbuhl4vV7bOy899RNzX4aCT-hRnKmX3ZMtKyuTzDVYMqMg) 负责页面内的交互控制。版本控制与部署：项目生命周期完全依托于 [Git](https://www.google.com/goto?url=CAESWQHrOzAV1mp8EtJz84JwNscpn-Xk8uzW99Im_qvigSf34peUa5gqH8mqfj31uskSQdl0aVcwhtWayebckhfo630z6GKmYt8OA2Z97odVPo8Hf_-MxYlzCktt) 进行版本控制，每次代码提交（Commit）都会触发 GitHub Actions 的自动化流水线，秒级同步更新至 play9377.github.io。 [[1](https://www.google.com/goto?url=CAESVgHrOzAVhT-2XjjUmllHCBO-R-pqcIZApTLk2TjMTjdbUiPBV95Wu3I-UBare6JN6oLGG68XdAGD12AcyDE7E08SHdWYw6_TynWwEhWW19_gPR8DtlyK)] (/goto?url=CAESVgHrOzAVhT-2XjjUmllHCBO-R-pqcIZApTLk2TjMTjdbUiPBV95Wu3I-UBare6JN6oLGG68XdAGD12AcyDE7E08SHdWYw6_TynWwEhWW19_gPR8DtlyK)参见GitHub Pages静态网站生成器[数字人文 (Digital Humanities)](https://www.google.com/goto?url=CAESegHrOzAVSfnihgWiaYjWGr6h6_jVkM_vDxKlJ3V6sZfJLyheIZkXFuX5dOHd44Lh7EWFhD3p4dmxozUGE32PtMQ_qufE583omKCdf84a6LcuqjB10cPTI44-9XeI4x9zDEzQqZfx8XC4sb8tS9sr-maXsPYL9yGIuPiB)
+Play9377.github.io
+
+play9377.github.io 是由开源社区独立开发者 Play9377 基于 GitHub Pages 平台搭建并全权维护的非营利性静态个人网络空间与全栈开源成果托管平台。
+
+该平台依托去中心化的全静态（JAMstack）技术架构，集中展示了涵盖数字人文文学归档、前端开发工具及效率增强插件在内的多元化开源项目矩阵。
+
+核心项目矩阵
+
+1. 纯静态个人博客空间 (Cv)项目定位：作为主域名的根基，该项目采用纯静态页面架构搭建。技术特色：移除了传统动态网站对底层数据库的依赖，完全依托 GitHub 的全球内容分发网络进行秒级资源分发，兼具极高的安全防御性与响应速度，主要用于沉淀开发者的技术栈及前端组件实验。
+
+2. 《莫拉莱特》数字化文本项目 (morality)项目宣言：“华夏文学巅峰之作”核心内容：该子模块属于数字人文领域的探索实践。项目利用现代 Web 前端技术，将特定篇幅的长篇叙事、古典文学或宏大世界观剧本进行网页化转译。通过响应式排版与动态视觉渲染，打破了传统纸质书与枯燥电子书的边界。
+
+3. 富文本与 Markdown 编辑器 (XK-Editor)功能特性：一款同时支持富文本与 Markdown 双模式的高性能前端文本编辑器。为 Web 开发者提供了一套轻量、易扩展、开箱即用的文本输入与排版解决方案。
+
+4. 趣味职场效率工具 (VSCODE)项目简介：一款极具创意的“在线摸鱼敲代码小工具”。通过在浏览器中高度复刻 VS Code 开发环境的视觉界面，实现“假装在敲代码，实际在划水”的职场趣味交互。
+
+5. 精选电子书索引库 (flyme-book)项目简介：精心收集并分类整理了各大主流电子书网站的下载途径。每本收录的图书均提供 ePub、Mobi 和 AZW3 三种跨平台主流阅读格式，旨在优化多端数字阅读体验。
+
+技术架构整个平台完美遵循了现代 JAMstack（JavaScript, APIs, Markup） 的无服务器化设计理念：
+🏗️ 前端渲染：采用 HTML5 语义化标签构建骨架，辅以 CSS3 动效进行文学文本的动态视觉表现，使用原生 JavaScript 实现富文本编辑器与趣味工具的复杂交互逻辑。
+🚀 自动化部署：项目生命周期完全依托 Git 进行版本控制。每次向主分支提交代码均会触发 GitHub Actions 的自动化构建与部署流水线，实现静态资源的秒级热更新。
+
+许可证与非营利声明
+
+本平台托管的所有开源项目均以开源协议向社区开放。所有项目均不包含任何形式的商业弹窗广告、付费墙或强制性商业变现模块，旨在维护纯净的开源共享与数字阅读体验。
